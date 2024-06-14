@@ -4,7 +4,7 @@
 
 3. [Классификация видов тестирования - часть 2](https://github.com/Olegsander78/Game-QA/wiki/Lesson3)
 
-4. Анализ и работа с требованиями
+4. [Анализ и работа с требованиями](https://github.com/Olegsander78/Game-QA/wiki/Lesson4) 
 
 5. Техники тест дизайна
 
