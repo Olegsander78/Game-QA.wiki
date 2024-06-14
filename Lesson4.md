@@ -23,7 +23,7 @@
 
 ## Решение д\з
 
-### 1. 
+1.    [Гуглдок с анализом](https://docs.google.com/document/d/1BQuiqFXNhfbw0p_-bY541jOKOtZHmbRaIst8w8W23lQ/edit?usp=drive_link)
 
-### 2. Для тестов выбрал Steam версию Fly Corp
+2.    Для тестов выбрал Steam версию Fly Corp
 
