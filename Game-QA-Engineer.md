@@ -6,9 +6,9 @@
 
 4. [Анализ и работа с требованиями](https://github.com/Olegsander78/Game-QA/wiki/Lesson4) 
 
-5. Техники тест дизайна
+5. [Техники тест дизайна](https://github.com/Olegsander78/Game-QA/wiki/Lesson5)
 
-6. Тестовые артефакты
+6. [Тестовые артефакты](https://github.com/Olegsander78/Game-QA/wiki/Lesson6)
 
 8. Внутренний мир игры
 
