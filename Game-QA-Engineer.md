@@ -10,15 +10,17 @@
 
 6. [Тестовые артефакты](https://github.com/Olegsander78/Game-QA/wiki/Lesson6)
 
-8. Внутренний мир игры
+7. [Выбор темы проекта](https://github.com/Olegsander78/Game-QA/wiki/Lesson7)
 
-9. Архитектура игр
+8. [Внутренний мир игры](https://github.com/Olegsander78/Game-QA/wiki/Lesson8)
 
-10. Ключевые особенности тестирования игр
+9. [Архитектура игр](https://github.com/Olegsander78/Game-QA/wiki/Lesson9)
 
-11. Игровые движки
+10. [Ключевые особенности тестирования игр](https://github.com/Olegsander78/Game-QA/wiki/Lesson10)
 
-12. Тестирование 2D и 3D графики
+11. [Игровые движки](https://github.com/Olegsander78/Game-QA/wiki/Lesson11)
+
+12. [Тестирование 2D и 3D графики]()
 
 13. Тестирование анимации и звука
 
