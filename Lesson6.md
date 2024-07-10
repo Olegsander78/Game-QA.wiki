@@ -18,4 +18,4 @@
 
 ## Решение д\з
 
-### 1. 
+###    [Гуглдок с Cheklist & TestCases](https://docs.google.com/spreadsheets/d/1Qs_3PIcLZ1YLQrPfpD8ZY0MqXHggJGiFpYkZsG8BL1I/edit?usp=sharing) 
