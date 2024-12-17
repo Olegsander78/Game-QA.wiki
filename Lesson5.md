@@ -25,5 +25,5 @@
 
 ### Решение д\з
 
-1.    [Гуглдок](https://docs.google.com/document/d/1zRm-Qh7ZXGet4N6P0_6RyR4ETqYwqTZgCyiF4JKgq58/edit?usp=drive_link)
+1&2.    [Гуглдок](https://docs.google.com/document/d/1zRm-Qh7ZXGet4N6P0_6RyR4ETqYwqTZgCyiF4JKgq58/edit?usp=drive_link)
 
